@@ -1,7 +1,9 @@
-## Olá Sou Regiane Firmino
+### Olá! 👋 Sou uma estudante de tecnologia
 
+Atualmente, estou me aprofundando nas seguintes áreas:
 
-- <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/71e3ef18-f3bf-48dc-827d-6cc65fd5a9d8" />      Sou estudante de tecnologia
-- <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/71e3ef18-f3bf-48dc-827d-6cc65fd5a9d8" />      Estou estoudando Backend Java
-- <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/803be0a3-072c-492c-88e3-a4fc01ad7aa2" />      Faço estágio na Microsoft
+- 👩‍🎓**Redes de Computadores:** Cursando Tecnologia em Redes de Computadores.
+- 👩‍💻**Desenvolvimento Backend:** Participando de um bootcamp de backend com Java.
+- 🏢**Cloud Computing:** Atuando como estagiário de Cloud Solution Architect.
 
+ Fique à vontade para explorar meus projetos e repositórios.
